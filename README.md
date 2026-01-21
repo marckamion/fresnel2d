@@ -13,7 +13,7 @@ F(w, y) = ∫ exp[i w (|x - y|²/2 - ψ(x))] d²x
 where:
 - `w` is the dimensionless frequency (120 values from 0.1 to 100)
 - `y = (y₁, y₂)` is the 2D image-plane position
-- `ψ(x)` is the lensing potential (default: cored isothermal model)
+- `ψ(x)` is the lensing potential (default: cored isothermal model with quadrupole---this is given in the function psi_xy())
 - Integration uses Gauss-Legendre quadrature with adaptive order (1000-10000 points per dimension)
 
 ## Features
@@ -89,8 +89,6 @@ The `notebooks/` directory contains a Jupyter notebook for visualization:
 fresnel2d/
 ├── src/
 │   ├── fresnel2d.c       # Main solver
-│   ├── axifresnel.c      # Axisymmetric reference implementation
-│   └── fresnel2d.c.bak   # Backup before tiling
 ├── data/
 │   └── gl*               # Gauss-Legendre quadrature files
 ├── notebooks/
