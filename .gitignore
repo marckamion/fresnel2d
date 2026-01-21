@@ -1,0 +1,23 @@
+# Compiled binaries
+*.o
+*.exe
+fresnel2d
+fresnel2d.exe
+
+# Output files
+*.out
+fresnel2d.out
+tile_sizes.txt
+
+# System files
+.DS_Store
+*~
+*.swp
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup files
+*.bak
