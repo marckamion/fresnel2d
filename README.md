@@ -1,6 +1,6 @@
 # fresnel2d
 
-A high-performance 2D Fresnel integral solver using FINUFFT (Flatiron Institute Non-Uniform Fast Fourier Transform) with OpenMP parallelization.
+A high-performance 2D Fresnel integral solver using FINUFFT (Flatiron Institute Non-Uniform Fast Fourier Transform) with OpenMP parallelization.  This code was developed as part of the work reported in "Fast Fourier Transform evaluation of the Fresnel integral for gravitational-wave lensing," by Nino Ephremidze, Marc Kamionkowski, and Cora Dvorkin, arXiv:2610.?????.
 
 ## Overview
 
